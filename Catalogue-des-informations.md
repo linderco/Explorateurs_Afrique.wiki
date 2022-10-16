@@ -1,1 +1,8 @@
-Welcome to the Explorateurs_Afrique wiki!
+# Catalogue des informations
+
+### Explorateurs
+
+* Date et lieu de naissance
+* Nationalité 
+* Formation
+* Occupation 
