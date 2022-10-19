@@ -6,6 +6,7 @@
 * Nationalité 
 * Formation
 * Occupation 
+* Lieu et date de décès 
 
 ### Expédition / voyage en Afrique
 
