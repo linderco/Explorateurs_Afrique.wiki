@@ -6,6 +6,7 @@
 * Nationalité 
 * Formation
 * Occupation 
+* Nombre de voyages en Afrique
 * Lieu et date de décès 
 
 ### Expédition / voyage en Afrique
