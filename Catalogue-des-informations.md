@@ -12,6 +12,7 @@
 
 * Date 
 * Mandaté par : 
+* But de l'expédition
 * Lieu de départ
 * Lieu d'arrivée 
 * Pays / région explorée
