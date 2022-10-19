@@ -16,5 +16,5 @@
 * Lieu de départ
 * Lieu d'arrivée 
 * Pays / région explorée
-* Découverte(s)
+* Découverte(s) / Accomplissement(s)
 * Dénouement de l'expédition 
