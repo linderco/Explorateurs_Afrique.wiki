@@ -8,12 +8,14 @@
 * Nationality --> Nationalité de l'individu (1 seule, au moment de la naissance). 
 
 ### Death 
-*Date --> Date de la mort de l'individu 
+* Date --> Date de la mort de l'individu 
 
 ### Birth 
-*Date --> Date de naissance de l'individu 
+* Date --> Date de naissance de l'individu 
 
 ### Geographical place
-*Date --> Date de l'évènement à ce lieu
-*Coordonnées géographiques 
-*Type --> Type de lieu. 
+* Date --> Date de l'évènement à ce lieu
+
+* Coordonnées géographiques 
+
+* Type --> Type de lieu. 
