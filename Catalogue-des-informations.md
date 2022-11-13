@@ -1,11 +1,11 @@
 # Catalogue des informations
 
 ### Person
-*Name --> Nom de la personne (je décide de limiter le nom à 1 (nom + prénom), celui qui semble le plus utilisé). 
+* Name --> Nom de la personne (je décide de limiter le nom à 1 (nom + prénom), celui qui semble le plus utilisé). 
 
-*Gender --> Genre de l'individu (H/F) 
+* Gender --> Genre de l'individu (H/F) 
 
-*Nationality --> Nationalité de l'individu (1 seule, au moment de la naissance). 
+* Nationality --> Nationalité de l'individu (1 seule, au moment de la naissance). 
 
 ### Death 
 *Date --> Date de la mort de l'individu 
