@@ -10,7 +10,7 @@
 ### Death 
 * Date --> Date de la mort de l'individu 
 
-### Birth 
+### Birth
 * Date --> Date de naissance de l'individu 
 
 ### Geographical place
@@ -19,3 +19,19 @@
 * Coordonnées géographiques 
 
 * Type --> Type de lieu. 
+
+### Organization
+* Name --> Nom de l'organisation 
+
+### Occupation 
+* Name --> Nom de l'occupation 
+* Definition --> Définition de l'occupation 
+
+### Purpose 
+* Definition : Definitino du but poursuivi 
+* Type : Type(s) de but poursuivi(s)
+
+### Exploration Trip 
+* Name : Nom du voyage
+* Date of debut : Date de début 
+* Date of end : Date de fin 
