@@ -28,7 +28,7 @@
 * Definition --> Définition de l'occupation 
 
 ### Purpose 
-* Definition : Definitino du but poursuivi 
+* Definition : Definition du but poursuivi 
 * Type : Type(s) de but poursuivi(s)
 
 ### Exploration Trip 
