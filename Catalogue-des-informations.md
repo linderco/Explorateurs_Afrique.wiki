@@ -12,4 +12,6 @@ Cette définition reste assez vague et en réalité le terme d'explorateur est t
 
 - **Name** : Forme de langage qui désigne les "person" étudiées. Tout en étant conscient que les personnes étudiées peuvent avoir plusieurs noms, où le changer au cours de leur vie, j'ai décidé de me limiter à un seul nom dans le cadre de ce travail. J'ai repris celui que les sources indiquait en tant que titre d'article. J'ai également regroupé sous le terme "name" le nom + le prénom de la personne. 
 
+-**Gender** : information relative au genre de la personne, dans le cadre de ce travail, il peut être Masculin (M) ou Féminin (F). 
+
 
