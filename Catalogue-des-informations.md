@@ -18,5 +18,6 @@ Cette définition reste assez vague et en réalité le terme d'explorateur est t
 
 
 # Birth
-
+- Information qui correspond à l'évènement temporel constitué par la naissance de la "person" étudiée. 
+- **Year** : Information qui désigne l'année lors de laquelle s'est produite cette naissance (je me suis limité à l'année car + de précision m'aurait semblé superflu par rapport à mes questionnements). 
 
