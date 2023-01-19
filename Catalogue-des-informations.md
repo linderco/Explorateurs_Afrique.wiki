@@ -41,4 +41,4 @@ Cette définition reste assez vague et en réalité le terme d'explorateur est t
 
 - **Name** : Nom donné à la période d'exploration. Dans ce travail, donné subjectivement par moi-même. 
 
-- **Definition* :  Information qui permet de décrire sommairement sous forme de texte en quoi consiste ce voyage. 
+- **Definition** :  Information qui permet de décrire sommairement sous forme de texte en quoi consiste ce voyage. 
