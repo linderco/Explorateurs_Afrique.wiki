@@ -17,3 +17,6 @@ Cette définition reste assez vague et en réalité le terme d'explorateur est t
 - **Native country** : Information qui désigne le pays d'origine de la personne. Dans le cadre de ce travail, j'ai simplifié cette notion en faisant le choix de limiter l'information à un seul pays (peu problématique car les "doubles nationalités" sont moins fréquentes par le passé). 
 
 
+# Birth
+
+
