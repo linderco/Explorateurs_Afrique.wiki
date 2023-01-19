@@ -14,6 +14,6 @@ Voici la liste des informations qui sont répertoriées ici :
 
 - [Catalogue des informations utilisées](https://github.com/linderco/Explorateurs_Afrique/wiki/Catalogue-des-informations)
 
-- [Modèle conceptuel] 
+- [Modèle conceptuel](https://github.com/linderco/Explorateurs_Afrique/wiki/Mod%C3%A8le-conceptuel)
 
 - [Modèle logique]
