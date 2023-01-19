@@ -8,4 +8,6 @@ Le terme explorateur est défini comme tel par le dictionnaire Larousse:
 
    *Personne qui fait un voyage de découverte dans un pays lointain, une région inconnue.* 
 
+Cette définition reste assez vague et en réalité le terme d'explorateur est très ambigu. En réalité, c'est souvent une condition temporaire des "person" citées dans cette recherche, qui effectuent avant, pendant ou après leurs explorations, d'autres activités (par exemple militaire, politique ou autres). Etudier les autres activités de ces explorateurs serait intéressant, mais je n'ai pas souhaité ajouter cette recherche à mon travail. Ces personnes seront donc étudiées uniquement au moment où elles effectuent des explorations sur le continent africain. 
+
 
