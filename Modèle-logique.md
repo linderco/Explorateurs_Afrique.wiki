@@ -1,24 +1,24 @@
 Tables et relations à créer dans la base de données 
 
-Table "person" 
+# Table "person" 
 Person takes part to "Exploration period"
 
-Table death 
+# Table death 
 Death takes life away from "person"
 Death is located at "geographical place"
 
-Table birth 
+# Table birth 
 Birth gives life to "person"
 Birth is located at "geographical place"
 
-Table pursuit
+# Table pursuit
 pursuit is pursuit of "exploration period"
 Pursuit is pursuit by "person"
 Pursuit is located at "geographical place" 
 
-Table Exploration period
+# Table Exploration period
 
-Table geographical place. 
+# Table geographical place. 
 
 
 
