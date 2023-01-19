@@ -12,7 +12,7 @@ Voici la liste des informations qui sont répertoriées ici :
 
 - [Sources et documentation](https://github.com/linderco/Explorateurs_Afrique/wiki/Sources)
 
-- [Catalogue des informations utilisées]
+- [Catalogue des informations utilisées](https://github.com/linderco/Explorateurs_Afrique/wiki/Catalogue-des-informations)
 
 - [Modèle conceptuel] 
 
