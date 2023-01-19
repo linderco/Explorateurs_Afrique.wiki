@@ -42,3 +42,6 @@ Cette définition reste assez vague et en réalité le terme d'explorateur est t
 - **Name** : Nom donné à la période d'exploration. Dans ce travail, donné subjectivement par moi-même. 
 
 - **Definition** :  Information qui permet de décrire sommairement sous forme de texte en quoi consiste ce voyage. 
+
+# Pursuit 
+- Cette information est celle qui lie différentes tables de la base de données entre elle (en mettant en relation, personne, voyage d'exploration, et lieu géographique), tout en leur donnant une temporalité. En effet, la "pursuit" désigne un événement temporaire, faisant lui-même parti d'un des voyages d'exploration effectué par l'explorateur étudié. Ainsi, on peut décomposer chacun des voyages effectué en étapes auxquelles on peut attribuer associer de multiples informations. 
