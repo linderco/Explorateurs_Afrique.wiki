@@ -45,3 +45,11 @@ Cette définition reste assez vague et en réalité le terme d'explorateur est t
 
 # Pursuit 
 - Cette information est celle qui lie différentes tables de la base de données entre elle (en mettant en relation, personne, voyage d'exploration, et lieu géographique), tout en leur donnant une temporalité. En effet, la "pursuit" désigne un événement temporaire, faisant lui-même parti d'un des voyages d'exploration effectué par l'explorateur étudié. Ainsi, on peut décomposer chacun des voyages effectué en étapes auxquelles on peut attribuer associer de multiples informations. 
+
+- **label** : cette information consiste en quelques mots qui peuvent permettre d'identifier rapidement l'évènement décrit par "pursuit". 
+
+- **definition** : Cette information permet de décrire l'évènement de la "pursuit". 
+
+- **begin_date** : Cette information définit le moment où débute l'évènement, sous forme de date signifiée en format YYYY-MM-DD. (Complète ou partielle)
+
+- **end_date** : Cette information définit le moment où se termine l'évènement, sous forme de date signifiée en format YYYY-MM-DD. (Complète ou partielle)
