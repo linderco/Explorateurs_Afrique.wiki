@@ -4,4 +4,16 @@
 
 Bienvenue sur la page d'accueil du projet de recherche __"Explorateurs de l'Afrique"__ !
 
-Vous vous trouvez ici sur la partie "Wiki" du projet, les données se trouvent [dans la partie Code.](https://github.com/linderco/Explorateurs_Afrique)
+Vous vous trouvez ici sur la partie "Wiki" du projet, les données se trouvent [dans la partie Code.](https://github.com/linderco/Explorateurs_Afrique) Dans la partie code, vous trouverez les données produites dans le cadre de ce projet. 
+
+Voici la liste des informations qui sont répertoriées ici : 
+
+- Présentation du projet de recherche. 
+
+- Sources et documentation 
+
+- Catalogue des informations utilisées 
+
+- Modèle conceptuel 
+
+- Modèle logique
