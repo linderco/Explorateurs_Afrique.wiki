@@ -16,4 +16,4 @@ Voici la liste des informations qui sont répertoriées ici :
 
 - [Modèle conceptuel](https://github.com/linderco/Explorateurs_Afrique/wiki/Mod%C3%A8le-conceptuel)
 
-- [Modèle logique]
+- [Modèle logique](https://github.com/linderco/Explorateurs_Afrique/wiki/Mod%C3%A8le-logique)
