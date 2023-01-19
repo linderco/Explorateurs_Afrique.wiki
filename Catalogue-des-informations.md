@@ -24,3 +24,12 @@ Cette définition reste assez vague et en réalité le terme d'explorateur est t
 # Death
 - Information qui correspond à l'évènement temporel constitué par la mort de la "person" étudiée. 
 - **Year** : Information qui désigne l'année lors de laquelle s'est produite cette mort (je me suis limité à l'année car + de précision m'aurait semblé superflu par rapport à mes questionnements). 
+
+# Geographical place
+-Cette information désigne une portion limitée de l'espace (mise en lien dans la base de données avec des actions, personnes, etc). 
+
+- **Name** : Information qui désigne le terme par lequel cet espace est désigné. Là aussi, les noms peuvent être multiples et pourtant je n'en présente qu'un seul pour la clarté du dossier (le plus commun, selon notre vision européano-centrée de la géographie africaine). Plutôt que de créer une catégorie "type" (ce que je ferais certainement dans un dossier plus complet), j'indique directement dans le nom s'il s'agit d'un lac, d'un désert (sans spécification une ville ou un village). 
+
+- **Country** : Information qui désigne le pays dans lequel se trouve la "geographical place". IMPORTANT : dans le cadre de ce travail, j'ai indiqué le pays selon les frontières actuelles, mais dans le cadre d'une recherche élargie, il faudrait déterminer le pays ou l'entité territoriale qui comprenait le lieu à l'époque concernée. 
+
+-**Continent** : Information qui désigne le continent dans lequel se trouve le lieu géographique. Encore une fois, cela concerne les considérations géographiques contemporaines. 
