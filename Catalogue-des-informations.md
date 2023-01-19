@@ -32,4 +32,6 @@ Cette définition reste assez vague et en réalité le terme d'explorateur est t
 
 - **Country** : Information qui désigne le pays dans lequel se trouve la "geographical place". IMPORTANT : dans le cadre de ce travail, j'ai indiqué le pays selon les frontières actuelles, mais dans le cadre d'une recherche élargie, il faudrait déterminer le pays ou l'entité territoriale qui comprenait le lieu à l'époque concernée. 
 
--**Continent** : Information qui désigne le continent dans lequel se trouve le lieu géographique. Encore une fois, cela concerne les considérations géographiques contemporaines. 
+- **Continent** : Information qui désigne le continent dans lequel se trouve le lieu géographique. Encore une fois, cela concerne les considérations géographiques contemporaines. 
+
+- **Region** : Information qui désigne la région dans lequel se trouve le lieu géographique. Région est un terme très vague. Dans le cadre de ce dossier, l'information région me sert surtout à déterminer dans quelle "grande partie" de l'Afrique a eu lieu chaque expédition. En faisant des recherches, je suis tombé sur cette catégorisation régionale qui sépare l'Afrique en 4 régions que j'ai conservées pour compléter mes données. Afrique septentrionale, Afrique occidentale, Afrique orientale, Afrique australe. 
