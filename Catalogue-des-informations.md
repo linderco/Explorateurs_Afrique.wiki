@@ -10,6 +10,6 @@ Le terme explorateur est défini comme tel par le dictionnaire Larousse:
 
 Cette définition reste assez vague et en réalité le terme d'explorateur est très ambigu. En réalité, c'est souvent une condition temporaire des "person" citées dans cette recherche, qui effectuent avant, pendant ou après leurs explorations, d'autres activités (par exemple militaire, politique ou autres). Etudier les autres activités de ces explorateurs serait intéressant, mais je n'ai pas souhaité ajouter cette recherche à mon travail. Ces personnes seront donc étudiées uniquement au moment où elles effectuent des explorations sur le continent africain. 
 
-- **Name** : Tout en étant conscient que les personnes étudiées peuvent avoir plusieurs noms, où le changer au cours de leur vie, j'ai décidé de me limiter à un seul nom dans le cadre de ce travail. J'ai repris celui que les sources indiquait en tant que titre d'article. 
+- **Name** : Forme de langage qui désigne les "person" étudiées. Tout en étant conscient que les personnes étudiées peuvent avoir plusieurs noms, où le changer au cours de leur vie, j'ai décidé de me limiter à un seul nom dans le cadre de ce travail. J'ai repris celui que les sources indiquait en tant que titre d'article. J'ai également regroupé sous le terme "name" le nom + le prénom de la personne. 
 
 
