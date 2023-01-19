@@ -8,7 +8,7 @@ Vous vous trouvez ici sur la partie "Wiki" du projet, les données se trouvent [
 
 Voici la liste des informations qui sont répertoriées ici : 
 
-- Présentation du projet de recherche. 
+- [Présentation du projet de recherche.]( https://github.com/linderco/Explorateurs_Afrique/wiki/Pr%C3%A9sentation-du-projet-de-recherche)
 
 - Sources et documentation 
 
