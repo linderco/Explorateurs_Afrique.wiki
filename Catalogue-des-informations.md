@@ -6,6 +6,6 @@ Dans cette partie du dossier, j'explicite comment j'ai interprété les informat
 - Cette notion de "person" regroupe les êtres humains regroupés dans les sources utilisées sous le "terme parapluie" d'explorateur de l'Afrique. 
 Le terme explorateur est défini comme tel par le dictionnaire Larousse: 
 
-*Personne qui fait un voyage de découverte dans un pays lointain, une région inconnue.* 
+   *Personne qui fait un voyage de découverte dans un pays lointain, une région inconnue.* 
 
 
