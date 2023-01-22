@@ -1,7 +1,7 @@
 ![diagramme_afrique drawio](https://user-images.githubusercontent.com/115358407/213580433-fb92b643-a7ae-4946-a235-32e768771c55.png)
 
 
-## Explications du modèle conceptuel
+###  Explications du modèle conceptuel
 
 A la base, j'étais parti sur une version plus complexe de ce modèle conceptuel qui comprenait également les occupations et les éventuelles organisations affiliées aux voyages de ces explorateurs. 
 
