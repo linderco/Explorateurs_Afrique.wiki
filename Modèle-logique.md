@@ -1,4 +1,4 @@
-Tables et relations à créer dans la base de données 
+Ici est exprimé le modèle logique, qui indique les tables qui devront être créées dans la base de données. 
 
 # Table "person" 
 person(pk.person, person_name, gender, native_country)
