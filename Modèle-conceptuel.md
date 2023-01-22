@@ -3,6 +3,7 @@
 
 #  Explications du modèle conceptuel
 
+## Introduction
 A la base, j'étais parti sur une version plus complexe de ce modèle conceptuel qui comprenait également les occupations et les éventuelles organisations affiliées aux voyages de ces explorateurs. 
 
 Cependant, je l'ai passablement simplifié afin de disposer d'une base de donnée plus pratique à utiliser (et également car la collecte d'informations à la main, même pour une dizaine de lignes, a pris passablement de temps). 
