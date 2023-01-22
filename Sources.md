@@ -11,4 +11,4 @@ Les informations contenues dans la base de données ont été obtenues par ces s
 
 ## Pour la contextualisation
 
-Olivier Grenouilleau, _Quand les européens découvraient l'Afrique intérieure_
+Olivier Grenouilleau, _Quand les européens découvraient l'Afrique intérieure_ , Tallandier (2021)
